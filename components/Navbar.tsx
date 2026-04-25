@@ -167,7 +167,7 @@ export default function Navbar() {
               onMouseLeave={e => {
                 e.currentTarget.style.transform = 'scale(1)'
                 document.querySelectorAll('.menu-link').forEach(el => {
-                  el.style.color = 'var(--white)'
+                  (el as HTMLElement).style.color = 'var(--white)'
                 })
               }}
             >
